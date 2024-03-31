@@ -1,5 +1,6 @@
 Welcome to the Grid_sdm_build wiki!
 # Tioga
+[How to Build|build-the-code]
 This is to use the latest Grid version as of 03/26/24 ([da593796123f99307b486350f8b2ef6ae7d2c375](https://github.com/paboyle/Grid/tree/da593796123f99307b486350f8b2ef6ae7d2c375))
 ## Source
 * go to `./tioga/src`
