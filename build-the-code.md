@@ -1,7 +1,8 @@
 This is to use the latest Grid version as of 03/26/24 ([da593796123f99307b486350f8b2ef6ae7d2c375](https://github.com/paboyle/Grid/tree/da593796123f99307b486350f8b2ef6ae7d2c375))
 ## Source
 * go to `./tioga/src`
-* execute `get.sh` to download the source codes, and substitute `GaugeConfigurationMasked.h`. This basically substitute SU3 objects as SU(Nc) objects (SU3 -> FundamentalMatrices, SU3Adjoint -> AdjointMatrices) to hack the compilation error.
+* execute `get.sh` to download the source codes, and substitute `GaugeConfigurationMasked.h`. This basically substitute SU3 objects as SU(Nc) objects (SU3 -> FundamentalMatrices, SU3Adjoint -> AdjointMatrices) to hack the compilation error for Nc!=3. 
+* GaugeConfigurationMasked.h was found not to be used for the mobius_HSDM run.
 
 ## Build Grid
 * Go to `./tioga`
