@@ -5,8 +5,8 @@ This is to use the latest Grid version as of 03/26/24 ([da593796123f99307b486350
 
 ## Build Grid
 * Go to `./tioga`
-* Execute build_all.sh. This script will execute build_lime.sh and build_grid.sh. And the compilation log will be also printed into log.lime, log.grid_Nc4, and etcs.
-* Each of build_lime.sh or build_grid.sh will first load modules by using “env.sh” script. This includes all the modules and environmental variables. 
+* Execute `build_all.sh`. This script will execute `build_lime.sh` and `build_grid.sh`. And the compilation log will be also printed into `log.lime, log.grid_Nc4`, and etcs.
+* Each of `build_lime.sh` or `build_grid.sh` will first load modules by using `env.sh` script. This includes all the modules and environmental variables. 
 
 ## Build mobius_HSDM
 * Go to `./tioga/install/gauge_gen_Nc4/src`
