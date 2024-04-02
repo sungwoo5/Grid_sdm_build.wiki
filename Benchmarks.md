@@ -18,7 +18,7 @@
 | Tioga*  | -N 1 -n 2 (1.1.1.2)  | 3.23 |  2.92 | 
 | Tioga*  | -N 1 -n 4 (1.1.2.2)  | 5.81 |  5.09 | 
 | Tioga*  | -N 1 -n 8 (1.2.2.2)  | 10.5 |  8.88 | 
-| Tioga*  | -N 2 -n 8 (2.2.2.2)  | 9.78 |  8.26 | 
+| Tioga*  | -N 2 -n 16 (2.2.2.2)  | 9.78 |  8.26 | 
 
 (^) Runs from Nobuyuki's cpu build, `/usr/workspace/lsd/matsumoto5/su4_dm_grid_lsd`  
 (**) Runs from Oliver's cpu build, `/usr/workspace/lsd/witzel2/GRID-develop-2024-02-07`  
@@ -33,7 +33,7 @@
 | Tioga*  | -N 1 -n 2 (1.1.1.2)  | 1.62 | 0.92 | 1.46 | 0.83 | 
 | Tioga*  | -N 1 -n 4 (1.1.2.2)  | 1.45 | 0.82 | 1.28 | 0.73 | 
 | Tioga*  | -N 1 -n 8 (1.2.2.2)  | 1.31 | 0.74 | 1.11 | 0.63 | 
-| Tioga*  | -N 2 -n 8 (2.2.2.2)  | 1.22 | 0.69 | 1.03 | 0.58 | 
+| Tioga*  | -N 2 -n 16 (2.2.2.2)  | 1.22 | 0.69 | 1.03 | 0.58 | 
 
 ## Benchmark_dwf_fp32, strong scaling
 
