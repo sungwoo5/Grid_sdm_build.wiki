@@ -54,7 +54,10 @@
 
 # dweofa_mobius_HSDM
 
-| Cluster  | MPI |   Nc=4<br>TFlop/s per node | Nc=3<br>TFlop/s per node|
+* HMC run with [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
+* 
+
+| Cluster  | Global lattice size | MPI | Time (s) <br>for a single HMC trajectory |   
 |----------|-----|----------|-----| 
-| Ruby^ | -N 2 -n 4 (1.1.2.2)  | 0.40 | 0.32 | 
-| Ruby**  | -N 2 -n 4 (1.1.2.2)  | 0.37 | 0.32 | 
+| Tioga* | (16.16.16.8)  | -N 1 -n 8 (2.2.2.1)  | 54s | 
+| Tioga* | (32.32.32.16) | -N 2 -n 16 (2.2.2.2)  | 224s |
