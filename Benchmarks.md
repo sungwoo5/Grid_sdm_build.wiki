@@ -54,7 +54,7 @@
 
 # dweofa_mobius_HSDM
 
-* [1-flavor Nc=4 mobius HMC](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/install/gauge_gen_Nc4/src/dweofa_mobius_HSDM_v3.cc) run with [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
+* [1-flavor Nc=4 mobius HMC](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/install/gauge_gen_Nc4/src/dweofa_mobius_HSDM_v3.cc) test run using an input [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
 
 | Cluster  | Global lattice size | MPI | Time (s) <br>for a single HMC trajectory |   
 |----------|-----|----------|-----| 
