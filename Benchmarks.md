@@ -51,3 +51,10 @@
 (^) Runs from Nobuyuki's cpu build, `/usr/workspace/lsd/matsumoto5/su4_dm_grid_lsd`  
 (*) Runs from this gpu build. 
 
+
+# dweofa_mobius_HSDM
+
+| Cluster  | MPI |   Nc=4<br>TFlop/s per node | Nc=3<br>TFlop/s per node|
+|----------|-----|----------|-----| 
+| Ruby^ | -N 2 -n 4 (1.1.2.2)  | 0.40 | 0.32 | 
+| Ruby**  | -N 2 -n 4 (1.1.2.2)  | 0.37 | 0.32 | 
