@@ -65,4 +65,4 @@
 | Tioga* | (64.64.64.24) | -N 1 -n 8 (2.2.2.1)  | fail |
 | Tioga* | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | fail |
 
-(*) GPU memory usage increased to ~92% of the total node memory (64GB*8), while CPU memory usage increased to ~45% of the total node memory ()
+(*) GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
