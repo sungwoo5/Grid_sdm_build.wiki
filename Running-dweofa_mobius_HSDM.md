@@ -19,6 +19,24 @@
 
 Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
 
+## Anti-periodic
+
+    Plaquette  [ 1 ] 0.2266553594088255
+    Plaquette  [ 2 ] 0.319389310535223
+    Plaquette  [ 3 ] 0.3718960872204574
+    Plaquette  [ 4 ] 0.4059028740223944
+    Polyakov Loop  [ 1 ] (-0.0003634006300238682,-0.0007992391842426417)
+    Polyakov Loop  [ 2 ] (0.002865897016621042,-0.004305925079169087)
+    Polyakov Loop  [ 3 ] (0.0009661308552689528,0.003435632989716218)
+    Polyakov Loop  [ 4 ] (-0.002526383871951586,-0.0007709003278384668)
+    Written NERSC RNG STATE ./ckpoint_rng.1 checksum bd8360a0
+    Written NERSC Configuration on ./ckpoint_lat.1 checksum 9671f5bd plaq 0.226655
+    Written NERSC RNG STATE ./ckpoint_rng.2 checksum 1ab8d51b
+    Written NERSC Configuration on ./ckpoint_lat.2 checksum 700c98da plaq 0.319389
+    Written NERSC RNG STATE ./ckpoint_rng.3 checksum 9053177e
+    Written NERSC Configuration on ./ckpoint_lat.3 checksum 855518e0 plaq 0.371896
+    Written NERSC RNG STATE ./ckpoint_rng.4 checksum 5b31d160
+    Written NERSC Configuration on ./ckpoint_lat.4 checksum 6e90b33a plaq 0.405903
 
 ## Periodic
 time periodic fermionic BC, {1,1,1,1} is used in this [previous commit](https://github.com/sungwoo5/Grid_sdm_build/commit/756f65f100dca03892a07660f8e0adc352fd7ba5)
