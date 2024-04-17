@@ -17,7 +17,7 @@
 
 # Checks
 
-Following is the Plaquette, Polyakov Loop, and the gauge configuration checksum from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
+Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
 
 
 ## Periodic
