@@ -1,7 +1,7 @@
 1-flavor Nc=4 mobius domain wall fermion HMC using the [code](https://github.com/sungwoo5/Grid_sdm_build/blob/main/src/gauge_gen_Nc4/dweofa_mobius_HSDM_v3.cc). 
 
 # Test run
-Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb) uses time anti-periodic fermionic BC, {1,1,1,-1}. The tests are being done with periodic BC using the commit before 04/18/24, but the code performance was not affected by BC. 
+Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb) uses time anti-periodic fermionic BC, {1,1,1,-1}. The tests in this section are being done with periodic BC using the commit before 04/18/24, but the code performance was not affected by BC. 
 
 ## Tioga
 * test run using an input [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
@@ -39,7 +39,7 @@ node | task/node | openmp | mpi |  nconf/2h | Time(s)/traj
 
 # Checks
 
-Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml). Followings are from Tioga. 
+Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml). Followings are obtained from Tioga. 
 
 ## Anti-periodic
 With time anti-periodic fermionic BC, {1,1,1,-1} used since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb)
