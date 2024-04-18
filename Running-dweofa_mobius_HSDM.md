@@ -18,7 +18,7 @@
 
 ## CPU cluster
 * [1-flavor Nc=4 mobius HMC](https://github.com/sungwoo5/Grid_sdm_build/blob/main/src/gauge_gen_Nc4/dweofa_mobius_HSDM_v3.cc) test run using an input [ip_hmc_mobius_cold.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius_cold.xml)  
-* From cpu_timing.xsx from Nobuyuki on 04/15/2024
+* From cpu_timing.xlsx from Nobuyuki on 04/15/2024
 ![](https://github.com/sungwoo5/Grid_sdm_build/assets/92406206/538a8b53-a782-4b01-a149-9703ea813b56)
 ![](https://github.com/sungwoo5/Grid_sdm_build/assets/92406206/6b2d3eb0-7829-409e-a3e2-30bb9e63541e)
 
