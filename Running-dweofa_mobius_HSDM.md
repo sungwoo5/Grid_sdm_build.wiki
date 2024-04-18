@@ -1,7 +1,9 @@
+
 # Test run
 
+## Tioga
 * [1-flavor Nc=4 mobius HMC](https://github.com/sungwoo5/Grid_sdm_build/blob/main/src/gauge_gen_Nc4/dweofa_mobius_HSDM_v3.cc) test run using an input [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
-* Go to [tioga/run_test/run_dweofa_mobius_HSDM](https://github.com/sungwoo5/Grid_sdm_build/tree/main/tioga/run_test/run_dweofa_mobius_HSDM>). Execute `flux_dwf_fp32.sh` in the allocated interactive node or submit the job `flux submit submit_dwf_fp32.sh`
+* Go to [tioga/run_test/run_dweofa_mobius_HSDM](https://github.com/sungwoo5/Grid_sdm_build/tree/main/tioga/run_test/run_dweofa_mobius_HSDM). Execute `flux_dwf_fp32.sh` in the allocated interactive node or submit the job `flux submit submit_dwf_fp32.sh`
 
 | Cluster  | Global lattice size | MPI | Time (s) <br>for a single HMC trajectory |   
 |----------|-----|----------|-----| 
@@ -14,10 +16,28 @@
 
 (*) GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
 
+## CPU cluster
+* [1-flavor Nc=4 mobius HMC](https://github.com/sungwoo5/Grid_sdm_build/blob/main/src/gauge_gen_Nc4/dweofa_mobius_HSDM_v3.cc) test run using an input [ip_hmc_mobius_cold.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius_cold.xml)  
+* From cpu_timing.xsx from Nobuyuki on 04/15/2024
+![](https://github.com/sungwoo5/Grid_sdm_build/assets/92406206/538a8b53-a782-4b01-a149-9703ea813b56)
+![](https://github.com/sungwoo5/Grid_sdm_build/assets/92406206/6b2d3eb0-7829-409e-a3e2-30bb9e63541e)
+
+node | task/node | openmp | mpi |  nconf/2h | Time(s)/traj
+-- | -- | -- | -- | -- | -- 
+2 | 2 | 24 | 2.2.1.1 | 12 | 550.502
+2 | 4 | 12 | 2.2.2.1 | 12 | 565.967917
+4 | 2 | 24 | 2.2.2.1 | 40 | 178.922578
+4 | 2 | 12 | 2.2.2.2 | 28 | 256.158679
+8 | 2 | 24 | 2.2.2.2 | 78 | 90.7078551
+8 | 4 | 12 | 4.2.2.2 | 91 | 77.9610901
+16 | 2 | 24 | 4.2.2.2 | 150 | 47.2628087
+16 | 4 | 12 | 4.4.2.2 | 175 | 40.422236
+
+
 
 # Checks
 
-Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
+Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml). Followings are from Tioga. 
 
 ## Anti-periodic
 With time anti-periodic fermionic BC, {1,1,1,-1} used since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb)
