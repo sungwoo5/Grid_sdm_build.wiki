@@ -1,6 +1,6 @@
 1-flavor Nc=4 mobius domain wall fermion HMC using the [code](https://github.com/sungwoo5/Grid_sdm_build/blob/main/src/gauge_gen_Nc4/dweofa_mobius_HSDM_v3.cc). 
 
-# Test run
+# Time estimates
 Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb) uses time anti-periodic fermionic BC, {1,1,1,-1}. The tests in this section are being done with periodic BC using the commit before 04/18/24, but the code performance was not affected by BC. 
 
 ## Tioga
