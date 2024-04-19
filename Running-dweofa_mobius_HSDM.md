@@ -39,7 +39,8 @@ node | task/node | openmp | mpi |  nconf/2h | Time(s)/traj
 
 # Checks
 
-Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml). Followings are obtained from Tioga. 
+* Following is the list of Plaquette, Polyakov Loop, gauge configuration and random number checksum values from the 4 trajectories generated using [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml), obtained from Tioga. 
+* Lattice volume: `--grid 16.16.16.8`
 
 ## Anti-periodic
 With time anti-periodic fermionic BC, {1,1,1,-1} used since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb)
