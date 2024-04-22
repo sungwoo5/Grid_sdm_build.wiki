@@ -8,7 +8,7 @@
 * Comparison point (DWF4): average of runs for local volume 24^4 and 32^4. 
 * Weak scaling test: number of tasks and the problem size are increased but **the workload per task is constant**.
 * The results are automatically taken with overlapped communications.
-* Benchmark_ITT on 1-GPU gives a runtime error: https://github.com/paboyle/Grid/issues/452
+* Benchmark_ITT on 1 Nvidia (Lassen) GPU gives a runtime error: https://github.com/paboyle/Grid/issues/452
 
 * Single precision
 
