@@ -3,7 +3,7 @@
 # Time estimates
 Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb) uses time anti-periodic fermionic BC, {1,1,1,-1}. The tests in this section are being done with periodic BC using the commit before 04/18/24, but the code performance was not affected by BC. 
 
-## Tioga
+## Tioga and Lassen
 * test run using an input [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
 * Go to [tioga/run_test/run_dweofa_mobius_HSDM](https://github.com/sungwoo5/Grid_sdm_build/tree/main/tioga/run_test/run_dweofa_mobius_HSDM). Execute `flux_dwf_fp32.sh` in the allocated interactive node or submit the job `flux submit submit_dwf_fp32.sh`
 
@@ -16,8 +16,10 @@ Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sd
 | Tioga | (64.64.64.24) | -N 1 -n 8 (2.2.2.1)  | fail |
 | Tioga | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | fail |
 | Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.2.1)  | 88 | 
+| Lassen | (32.32.32.16)  | -N 1 -n 4 (2.2.2.1)  | fail** | 
 
-(*) GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
+(*) Tioga GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
+(**) Lassen out of GPU memory error
 
 ## CPU cluster
 * test run using an input [ip_hmc_mobius_cold.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius_cold.xml)  (it's a cold start, different from a hot start one [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml))
