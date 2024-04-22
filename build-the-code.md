@@ -18,6 +18,7 @@ This is to use the latest Grid version as of 03/26/24 ([da593796123f99307b486350
 
 # More details
 
+
 ## --enable-shm
 In the configuration options for Grid, one can select the SHM allocation technique. 
 
@@ -50,3 +51,7 @@ In other words, each MPI ranks are treated as separate nodes. However, this run 
 This configure option for Grid substitutes the deprecated option `--enable-accelerator-cshift` used in the old Grid version (06/15/23 [e3e1cc1](https://github.com/paboyle/Grid/commit/e3e1cc19620b8ee9834dfb35491ff6c36857d52c)). It is turned on by default. 
 As explained above, turning off this feature will significantly affect the MPI performance. 
 
+## cuda/11.2 for Lassen
+* This cuda version is recommended in this relatively old threads, https://github.com/paboyle/Grid/issues/346
+* Even though [the summit documentation](https://docs.olcf.ornl.gov/systems/summit_user_guide.html#unsupported-cuda-versions-do-not-work-with-gpu-aware-mpi) says the cuda version later than `cuda/11.0.3` is not officially supported for GPU-aware MPI, we checked `cuda/11.2` worked fine on the Lassen. 
+* `cuda/11.8` didn't work with GPU-aware MPI. In other words, it can only work by turning off the GPUDirect `PAMI_IBV_DISABLE_SHMEM=1`, and then the performance becomes very bad. 
