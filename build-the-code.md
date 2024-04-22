@@ -16,15 +16,19 @@ This is to use the latest Grid version as of 03/26/24 ([da593796123f99307b486350
 * The script `build_all.sh` will also execute `./build_gauge_gen.sh` to install. The executable will be at `install/gauge_gen_Nc4/bin/dweofa_mobius_HSDM_v3`
 
 
-# Details
+# More details
 
 ## --enable-shm
-In the configuration options for Grid, one can select the SHM allocation technique. For Tioga, for example, we used `--enable-shm=nvlink` (this name seems irrelevant to NVIDIA), and then the standard output will show the following in -N 2 -n 16 case:
+In the configuration options for Grid, one can select the SHM allocation technique. 
+
+### Tioga
+For Tioga, for example, we used `--enable-shm=nvlink` (this name seems irrelevant to NVIDIA), and then the standard output will show the following in -N 2 -n 16 case:
 
      AcceleratorHipInit: ========================
      SharedMemoryMpi:  World communicator of size 16
      SharedMemoryMpi:  Node  communicator of size 8
 
+### Lassen
 On the other hand, for Lassen, we used `--enable-shm=no` as it becomes slightly (2.6%) faster in `Benchmark_dwf_fp32 --mpi 2.2.1.1 --grid 32.32.32.16` run compared to `--enable-shm=nvlink` build. 
 
      AcceleratorCudaInit: ================================================
@@ -33,10 +37,14 @@ On the other hand, for Lassen, we used `--enable-shm=no` as it becomes slightly 
 
 With this disabled shm option, the code seems not distinguish the mpi ranks within the same node. Therefore, for example, the benchmark runs will not show flop/s per node value properly,
 
-     
+     [park49@lassen29:benchmarks]$ lrun -M '-gpu' -n 4 ./Benchmark_dwf_fp32 --mpi 2.2.1.1 --grid 32.32.32.16 --accelerator-threads 4 --shm 2048 --shm-mpi 1 -decomposition  --dslash-unroll --comms-concurrent --comms-overlap
+     (...)
      Grid : Message : 17.520639 s : Deo mflop/s =   3.77578e+06
      Grid : Message : 17.520665 s : Deo mflop/s per rank   943946
      Grid : Message : 17.520676 s : Deo mflop/s per node   943946
+     (...)
+
+In other words, each MPI ranks are treated as separate nodes. However, this run still properly utilize GPU-aware MPI and GPUDirect (provided via nvlink for NVIDIA GPUs) as it will cause runtime error without `-M -gpu` option to use GPUDirect. If you don't want to use GPUDirect, one can bypass the runtime error by setting the environment variable `PAMI_IBV_DISABLE_SHMEM=1` as shown in this (quickstart guide)[https://lc.llnl.gov/confluence/display/SIERRA/Quickstart+Guide], but it will significantly reduce the performance of the multi-rank MPI run.
 
 ## --enable-accelerator-aware-mpi
 This configure option for Grid substitutes the deprecated option `--enable-accelerator-cshift` used in the old Grid version (06/15/23 [e3e1cc1](https://github.com/paboyle/Grid/commit/e3e1cc19620b8ee9834dfb35491ff6c36857d52c)).
