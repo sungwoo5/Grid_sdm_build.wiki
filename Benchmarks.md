@@ -3,6 +3,7 @@
 * The old (06/15/23 [e3e1cc1](https://github.com/paboyle/Grid/commit/e3e1cc19620b8ee9834dfb35491ff6c36857d52c)) and new (this gpu build, 03/26/24 [da59379](https://github.com/paboyle/Grid/commit/da593796123f99307b486350f8b2ef6ae7d2c375)) versions of Grid software show no performance difference. 
 * The number of OMP threads (CPU) has a negligible impact on the performance of GPU runs.
 
+
 ## Benchmark_ITT 
 * Comparison point (DWF4): average of runs for local volume 24^4 and 32^4. 
 * Weak scaling test: number of tasks and the problem size are increased but **the workload per task is constant**.
