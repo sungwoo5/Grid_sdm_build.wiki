@@ -45,6 +45,26 @@ node | task/node | openmp | mpi |  nconf/2h | Time(s)/traj
 ## Anti-periodic
 With time anti-periodic fermionic BC, {1,1,1,-1} used since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sdm_build/commit/0b09977e31ab662d4c1ea3e10218341faa3d9dbb)
 
+    Plaquette  [ 1 ] 0.2266545062336915
+    Plaquette  [ 2 ] 0.319377155912955
+    Plaquette  [ 3 ] 0.3718852355764415
+    Plaquette  [ 4 ] 0.405971982109836
+    Polyakov Loop  [ 1 ] (-0.0003557621981903712,-0.0007811992923042938)
+    Polyakov Loop  [ 2 ] (0.002783941552329262,-0.004043689489547551)
+    Polyakov Loop  [ 3 ] (0.0003983519236926988,0.002875096961195159)
+    Polyakov Loop  [ 4 ] (-0.00187332480136498,-0.0007542669314529512)
+    Written NERSC RNG STATE ./ckpoint_rng.1 checksum bd8360a0
+    Written NERSC Configuration on ./ckpoint_lat.1 checksum 8483b1ab plaq 0.226655
+    Written NERSC RNG STATE ./ckpoint_rng.2 checksum 1ab8d51b
+    Written NERSC Configuration on ./ckpoint_lat.2 checksum 230e565d plaq 0.319377
+    Written NERSC RNG STATE ./ckpoint_rng.3 checksum 9053177e
+    Written NERSC Configuration on ./ckpoint_lat.3 checksum a8515ebc plaq 0.371885
+    Written NERSC RNG STATE ./ckpoint_rng.4 checksum 5b31d160
+    Written NERSC Configuration on ./ckpoint_lat.4 checksum 4e3deb9b plaq 0.405972
+
+## (deprecated) Periodic
+With time periodic fermionic BC, {1,1,1,1} used in this [previous commit](https://github.com/sungwoo5/Grid_sdm_build/commit/756f65f100dca03892a07660f8e0adc352fd7ba5)
+
     Plaquette  [ 1 ] 0.2266553594088255
     Plaquette  [ 2 ] 0.319389310535223
     Plaquette  [ 3 ] 0.3718960872204574
@@ -62,22 +82,3 @@ With time anti-periodic fermionic BC, {1,1,1,-1} used since 04/18/24 [commit](ht
     Written NERSC RNG STATE ./ckpoint_rng.4 checksum 5b31d160
     Written NERSC Configuration on ./ckpoint_lat.4 checksum 6e90b33a plaq 0.405903
 
-## (deprecated) Periodic
-With time periodic fermionic BC, {1,1,1,1} used in this [previous commit](https://github.com/sungwoo5/Grid_sdm_build/commit/756f65f100dca03892a07660f8e0adc352fd7ba5)
-
-    Plaquette  [ 1 ] 0.2266545062336915
-    Plaquette  [ 2 ] 0.319377155912955
-    Plaquette  [ 3 ] 0.3718852355764415
-    Plaquette  [ 4 ] 0.405971982109836
-    Polyakov Loop  [ 1 ] (-0.0003557621981903712,-0.0007811992923042938)
-    Polyakov Loop  [ 2 ] (0.002783941552329262,-0.004043689489547551)
-    Polyakov Loop  [ 3 ] (0.0003983519236926988,0.002875096961195159)
-    Polyakov Loop  [ 4 ] (-0.00187332480136498,-0.0007542669314529512)
-    Written NERSC RNG STATE ./ckpoint_rng.1 checksum bd8360a0
-    Written NERSC Configuration on ./ckpoint_lat.1 checksum 8483b1ab plaq 0.226655
-    Written NERSC RNG STATE ./ckpoint_rng.2 checksum 1ab8d51b
-    Written NERSC Configuration on ./ckpoint_lat.2 checksum 230e565d plaq 0.319377
-    Written NERSC RNG STATE ./ckpoint_rng.3 checksum 9053177e
-    Written NERSC Configuration on ./ckpoint_lat.3 checksum a8515ebc plaq 0.371885
-    Written NERSC RNG STATE ./ckpoint_rng.4 checksum 5b31d160
-    Written NERSC Configuration on ./ckpoint_lat.4 checksum 4e3deb9b plaq 0.405972
