@@ -15,8 +15,8 @@ Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sd
 | Tioga | (64.64.64.16) | -N 1 -n 8 (2.2.2.1)  | 2412* |
 | Tioga | (64.64.64.24) | -N 1 -n 8 (2.2.2.1)  | fail |
 | Tioga | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | fail |
-| Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.2.1)  | 88 | 
-| Lassen | (32.32.32.16)  | -N 1 -n 4 (2.2.2.1)  | fail** | 
+| Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.1.1)  | 88 | 
+| Lassen | (32.32.32.16)  | -N 1 -n 4 (2.2.1.1)  | fail** | 
 
 (*) Tioga GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
 (**) Lassen out of GPU memory error
