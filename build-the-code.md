@@ -44,7 +44,7 @@ With this disabled shm option, the code seems not distinguish the mpi ranks with
      Grid : Message : 17.520676 s : Deo mflop/s per node   943946
      (...)
 
-In other words, each MPI ranks are treated as separate nodes. However, this run still properly utilize GPU-aware MPI and GPUDirect (provided via nvlink for NVIDIA GPUs) as it will cause runtime error without `-M -gpu` option to use GPUDirect. If you don't want to use GPUDirect, one can bypass the runtime error by setting the environment variable `PAMI_IBV_DISABLE_SHMEM=1` as shown in this (quickstart guide)[https://lc.llnl.gov/confluence/display/SIERRA/Quickstart+Guide], but it will significantly reduce the performance of the multi-rank MPI run.
+In other words, each MPI ranks are treated as separate nodes. However, this run still properly utilize GPU-aware MPI and GPUDirect (provided via nvlink for NVIDIA GPUs) as it will cause runtime error without `-M -gpu` option to use GPUDirect. If you don't want to use GPUDirect, one can bypass the runtime error by setting the environment variable `PAMI_IBV_DISABLE_SHMEM=1` as shown in this [quickstart guide](https://lc.llnl.gov/confluence/display/SIERRA/Quickstart+Guide), but it will significantly reduce the performance of the multi-rank MPI run.
 
 ## --enable-accelerator-aware-mpi
 This configure option for Grid substitutes the deprecated option `--enable-accelerator-cshift` used in the old Grid version (06/15/23 [e3e1cc1](https://github.com/paboyle/Grid/commit/e3e1cc19620b8ee9834dfb35491ff6c36857d52c)).
