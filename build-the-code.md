@@ -48,5 +48,5 @@ In other words, each MPI ranks are treated as separate nodes. However, this run 
 
 ## --enable-accelerator-aware-mpi
 This configure option for Grid substitutes the deprecated option `--enable-accelerator-cshift` used in the old Grid version (06/15/23 [e3e1cc1](https://github.com/paboyle/Grid/commit/e3e1cc19620b8ee9834dfb35491ff6c36857d52c)).
-
+As explained above, turning off this feature will significantly affect the MPI performance. 
 
