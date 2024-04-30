@@ -17,13 +17,15 @@ Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sd
 | Tioga | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | (32.32.32.32)| GPU out-of-mem |
 | Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.1.1) | (8.8.16.8)   | 88 | 
 | Lassen | (24.24.24.12) | -N 1 -n 4 (2.2.1.1) | (12.12.24.12)| 250 | 
+| Lassen | (24.24.24.24) | -N 1 -n 4 (2.2.1.1) | (12.12.24.24)| GPU out-of-mem | 
 | Lassen | (32.32.32.16) | -N 1 -n 4 (2.2.1.1) | (16.16.32.16)| GPU out-of-mem | 
-| Lassen | (32.32.32.16) | -N 2 -n 8 (2.2.2.1) | (16.16.16.16)(7488MiB / 16384MiB)| 383 | 
+| Lassen | (32.32.32.16) | -N 2 -n 8 (2.2.2.1) | (16.16.16.16)| 383** | 
 | Lassen | (32.32.32.24) | -N 2 -n 8 (2.2.2.1) | (16.16.16.24)| GPU out-of-mem | 
 | Lassen | (32.32.32.32) | -N 2 -n 8 (2.2.2.1) | (16.16.16.32)| GPU out-of-mem | 
 
 (*) Tioga GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
-(**) Lassen out of GPU memory error
+
+(**) Lassen GPU memory usage is ~90% (14679MiB / 16384MiB). The Tioga GPU has 4x more memory, but it could fit an 8x larger local volume (32, 32, 32, 16), and I don't know why.
 
 ## CPU cluster
 * test run using an input [ip_hmc_mobius_cold.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius_cold.xml)  (it's a cold start, different from a hot start one [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml))
