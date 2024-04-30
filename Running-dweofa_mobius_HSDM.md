@@ -7,16 +7,20 @@ Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sd
 * test run using an input [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml)  
 * Go to [tioga/run_test/run_dweofa_mobius_HSDM](https://github.com/sungwoo5/Grid_sdm_build/tree/main/tioga/run_test/run_dweofa_mobius_HSDM). Execute `flux_dwf_fp32.sh` in the allocated interactive node or submit the job `flux submit submit_dwf_fp32.sh`
 
-| Cluster  | Global lattice size | MPI | Time (s) <br>for a single HMC trajectory |   
-|----------|-----|----------|-----| 
-| Tioga | (16.16.16.8)  | -N 1 -n 8 (2.2.2.1)  | 54 | 
-| Tioga | (32.32.32.16) | -N 2 -n 16 (2.2.2.2)  | 224 |
-| Tioga | (32.32.32.16) | -N 1 -n 8 (2.2.2.1)  | 352 |
-| Tioga | (64.64.64.16) | -N 1 -n 8 (2.2.2.1)  | 2412* |
-| Tioga | (64.64.64.24) | -N 1 -n 8 (2.2.2.1)  | fail |
-| Tioga | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | fail |
-| Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.1.1)  | 88 | 
-| Lassen | (32.32.32.16)  | -N 1 -n 4 (2.2.1.1)  | fail** | 
+| Cluster  | Global lattice size | MPI | local lattice | Time (s) <br>for a single HMC trajectory |   
+|----------|-----|----------|-----| -----| 
+| Tioga | (16.16.16.8)  | -N 1 -n 8 (2.2.2.1)  | (8.8.8.8)    | 54 | 
+| Tioga | (32.32.32.16) | -N 2 -n 16 (2.2.2.2) | (16.16.16.8) | 224 |
+| Tioga | (32.32.32.16) | -N 1 -n 8 (2.2.2.1)  | (16.16.16.16)| 352 |
+| Tioga | (64.64.64.16) | -N 1 -n 8 (2.2.2.1)  | (32.32.32.16)| 2412* |
+| Tioga | (64.64.64.24) | -N 1 -n 8 (2.2.2.1)  | (32.32.32.24)| GPU out-of-mem |
+| Tioga | (64.64.64.32) | -N 1 -n 8 (2.2.2.1)  | (32.32.32.32)| GPU out-of-mem |
+| Lassen | (16.16.16.8)  | -N 1 -n 4 (2.2.1.1) | (8.8.16.8)   | 88 | 
+| Lassen | (24.24.24.12) | -N 1 -n 4 (2.2.1.1) | (12.12.24.12)| 250 | 
+| Lassen | (32.32.32.16) | -N 1 -n 4 (2.2.1.1) | (16.16.32.16)| GPU out-of-mem | 
+| Lassen | (32.32.32.16) | -N 2 -n 8 (2.2.2.1) | (16.16.16.16)(7488MiB / 16384MiB)| 383 | 
+| Lassen | (32.32.32.24) | -N 2 -n 8 (2.2.2.1) | (16.16.16.24)| GPU out-of-mem | 
+| Lassen | (32.32.32.32) | -N 2 -n 8 (2.2.2.1) | (16.16.16.32)| GPU out-of-mem | 
 
 (*) Tioga GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
 (**) Lassen out of GPU memory error
