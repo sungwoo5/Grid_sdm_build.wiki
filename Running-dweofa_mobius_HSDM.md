@@ -25,7 +25,7 @@ Note that the commit since 04/18/24 [commit](https://github.com/sungwoo5/Grid_sd
 
 (*) Tioga GPU memory usage increased to ~92% of the total node memory (64GB * 8), while CPU memory usage increased to ~45% of the total node memory (512GB)
 
-(**) Lassen GPU memory usage is ~90% (14679MiB / 16384MiB). The Tioga GPU has 4x more memory, but it could fit an 8x larger local volume (32, 32, 32, 16), and I don't know why.
+(**) Lassen GPU memory usage is ~90% (14679MiB / 16384MiB). The Tioga GPU has 4x more memory, but it could fit an 8x larger local volume (32, 32, 32, 16) in (*), and I don't know why.
 
 ## CPU cluster
 * test run using an input [ip_hmc_mobius_cold.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius_cold.xml)  (it's a cold start, different from a hot start one [ip_hmc_mobius.xml](https://github.com/sungwoo5/Grid_sdm_build/blob/main/tioga/run_test/run_dweofa_mobius_HSDM/ip_hmc_mobius.xml))
