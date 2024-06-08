@@ -4,5 +4,6 @@ Welcome to the Grid_sdm_build wiki!
 * [How to Build](wiki/build-the-code)
 * [Benchmarks](wiki/Benchmarks)
 * [Running dweofa_mobius_HSDM](wiki/Running-dweofa_mobius_HSDM)
+* [Known bug](wiki/Bug)
 
 
